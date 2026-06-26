@@ -1,0 +1,33 @@
+{
+  "name": "aws-sqs-lambda-backpressure-planner",
+  "version": "1.0.0",
+  "description": "Throughput, retry, and DLQ planning toolkit for Lambda consumers behind AI queues.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "aws",
+    "ai",
+    "bedrock",
+    "typescript",
+    "serverless",
+    "serverless-backpressure"
+  ],
+  "author": "Dambert Munoz <dmsantillana2705@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.726.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.9"
+  }
+}
